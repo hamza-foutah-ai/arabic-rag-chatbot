@@ -4,6 +4,8 @@ A company assistant that answers employee and customer questions **in Arabic or 
 
 ![Screenshot](docs/screenshot.png)
 
+**Demo video (1 min):** [watch the chatbot answer Arabic questions from company documents](docs/arabic-rag-chatbot-demo.mp4)
+
 ## Why
 
 Most chatbots I deploy for companies in Jordan, Saudi Arabia and the UAE need three things:
